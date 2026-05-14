@@ -134,6 +134,7 @@ export default function TicketPage() {
   const [isDeleteModalOpen, setIsDeleteModalOpen] = useState(false);
   const [ticketToDelete, setTicketToDelete] = useState<ExtendedTicket | null>(null);
 
+  const [hasRelationships, setHasRelationships] = useState<Record<string, any>[]>([]);
   const [seats, setSeats] = useState<Record<string, any>[]>([]);
   const [orders, setOrders] = useState<Record<string, any>[]>([]);
   const [tickets, setTickets] = useState<ExtendedTicket[]>([]); 
