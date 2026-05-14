@@ -31,7 +31,6 @@ export async function GetCat() {
     return NextResponse.json(result);
 
   } catch (error) {
-    console.error(error); return NextResponse.json({ message: "Gagal menambahkan ticket.", detail: error.message || String(error) }, { status: 500 });
     return NextResponse.json(
       { message: "Gagal mengambil data ticket category." },
       { status: 500 }
